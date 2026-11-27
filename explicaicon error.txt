@@ -1,0 +1,1 @@
+Creo que no funciona poruqe pyinstaller no está instalado en eclipse.
